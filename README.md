@@ -513,8 +513,8 @@ SOFTWARE.
 
 📊 CodeAlpha Data Science Intern
 
-- 🐙 **GitHub:** [Your GitHub Profile URL]
-- 💼 **LinkedIn:** [Your LinkedIn Profile URL]
+- 🐙 **GitHub:**https://github.com/prarthona540
+- 💼 **LinkedIn:**www.linkedin.com/in/prarthona-biswas-a601a3359
 
 ---
 
